@@ -14,8 +14,8 @@
     "body-parser": "^1.20.9",
     "dotenv": "^16.3.2",
     "express": "^4.22.3",
-    "mongodb": "^5.9.2",
-    "mongoose": "^8.22.1"
+    "mongodb": "^8.0.0",
+    "mongoose": "^9.13.7"
   },
   "engines": {
     "node": "16.14.2"
